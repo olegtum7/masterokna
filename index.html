@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Мастер Окна</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:'Segoe UI', Arial, sans-serif;
+ background:#f4f8fc;
+ color:#1a2e40;
+ line-height:1.6;
+}
+
+/* HERO */
+header{
+ min-height:100vh;
+ background:linear-gradient(135deg,#ffffff,#e8f2ff);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:40px 20px;
+}
+.brand{
+ font-size:14px;
+ letter-spacing:3px;
+ text-transform:uppercase;
+ color:#2f80ed;
+ margin-bottom:15px;
+ font-weight:600;
+}
+h1{font-size:42px}
+.counter{font-size:48px;color:#2f80ed;margin-top:25px}
+
+/* SECTIONS */
+section{padding:80px 20px;max-width:1200px;margin:auto}
+h2{text-align:center;font-size:32px;margin-bottom:25px}
+.subtitle{text-align:center;max-width:800px;margin:0 auto 60px;color:#555}
+
+/* SERVICES */
+.services{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+ gap:35px;
+}
+.card{
+ background:#fff;
+ border-radius:22px;
+ box-shadow:0 20px 45px rgba(0,0,0,.1);
+ overflow:hidden;
+ opacity:0;
+ transform:translateY(40px);
+ transition:.8s ease;
+}
+.card.show{opacity:1;transform:none}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-content{padding:28px}
+
+/* ADVANTAGES */
+.advantages-wrap{
+ background:#ffffff;
+ border-radius:30px;
+ padding:60px 30px;
+ box-shadow:0 30px 80px rgba(47,128,237,.15);
+}
+.advantages{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+ gap:40px;
+}
+.adv{
+ display:flex;
+ gap:20px;
+ background:#f7fbff;
+ padding:25px;
+ border-radius:20px;
+ border:1px solid #e1ecff;
+ opacity:0;
+ transform:translateY(40px);
+ transition:.8s ease;
+}
+.adv.show{opacity:1;transform:none}
+.icon{
+ min-width:60px;
+ height:60px;
+ border-radius:50%;
+ background:#2f80ed;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+.icon svg{width:28px;height:28px;fill:#fff}
+
+/* FOOTER */
+footer{
+ background:#e8f2ff;
+ text-align:center;
+ padding:30px;
+ font-size:14px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+ position:fixed;
+ right:20px;
+ bottom:20px;
+ background:#2f80ed;
+ color:#fff;
+ padding:16px 18px;
+ border-radius:50px;
+ text-decoration:none;
+ box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+@media(max-width:768px){
+ h1{font-size:30px}
+ .counter{font-size:36px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<div class="brand">Мастер Окна</div>
+<h1>Ремонт пластиковых окон в Алматы</h1>
+<p>Профессиональный ремонт окон</p>
+<div class="counter">20+ лет опыта</div>
+</div>
+</header>
+
+<section>
+<h2>Наши услуги</h2>
+<div class="services">
+<div class="card animate">
+<img src="https://funke-gruppe.kz/wp-content/uploads/2021/11/fit_930_519_false_crop_1000_562_0_52_q90_1120531_be1a973f31.jpeg">
+<div class="card-content">
+<h3>Регулировка окон</h3>
+<p>Устраняем перекосы, сквозняки и проблемы с закрыванием створок.</p>
+</div>
+</div>
+
+<div class="card animate">
+<img src="https://okno.ru/files/787/zamena-uplotnitelya2.jpg">
+<div class="card-content">
+<h3>Замена уплотнителей</h3>
+<p>Восстанавливаем тепло- и шумоизоляцию окон.</p>
+</div>
+</div>
+
+<div class="card animate">
+<img src="https://okokna.ru/sites/default/files/styles/blog_704_328/public/079.jpg">
+<div class="card-content">
+<h3>Ремонт фурнитуры</h3>
+<p>Ручки, петли, механизмы — ремонт и замена.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="advantages-wrap">
+<h2>Преимущества Мастер Окна</h2>
+<p class="subtitle">Основное преимущество Мастер Окна — это сбалансированное соотношение стоимости и качества выполненных работ.</p>
+
+<div class="advantages">
+<div class="adv animate">
+<div class="icon"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg></div>
+<div><h3>Скоростная обработка заявок</h3><p>Работаем ежедневно с 9:00 до 20:00.</p></div>
+</div>
+
+<div class="adv animate">
+<div class="icon"><svg viewBox="0 0 24 24"><path d="M12 1a11 11 0 1 0 11 11A11 11 0 0 0 12 1zm1 11h5v2h-7V6h2z"/></svg></div>
+<div><h3>Быстрое решение проблем</h3><p>Выезд мастера по Алматы и пригороду.</p></div>
+</div>
+
+<div class="adv animate">
+<div class="icon"><svg viewBox="0 0 24 24"><path d="M9 16.17l-3.88-3.88L4 13.41 9 18.41 20 7.41 18.59 6z"/></svg></div>
+<div><h3>Качество и гарантии</h3><p>Гарантия на работы от 6 месяцев.</p></div>
+</div>
+
+<div class="adv animate">
+<div class="icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3l3 3-8.4 8.4H6.3v-3zM17.7 3a1 1 0 0 1 .7.3l2.3 2.3a1 1 0 0 1 0 1.4l-1.8 1.8-3-3 1.8-1.8a1 1 0 0 1 .7-.3z"/></svg></div>
+<div><h3>Надёжные материалы</h3><p>Только проверенные комплектующие.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Мастер Окна Алматы | <a href="tel:87015147595">8 (701) 514-75-95</a></p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/87015147595?text=Здравствуйте!%20Нужен%20ремонт%20окон%20в%20Алматы" target="_blank">WhatsApp</a>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('show') })
+},{threshold:.2});
+document.querySelectorAll('.animate').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
